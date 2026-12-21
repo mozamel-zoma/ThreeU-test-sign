@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ThreeU Email Signature</title>
+
+<style>
+  /* ===== EDIT: colours and sizes ===== */
+  :root {
+    --ink: #f8f8f5;        /* main text colour */
+    --soft: #e9eeeb;       /* title and company line */
+    --gold: #f2d37a;       /* website colour */
+    --fallback: #031c1e;   /* dark colour if the background image does not load */
+  }
+
+  body { margin:0; padding:20px; background:#ffffff; font-family:Oxygen, Arial, Helvetica, sans-serif; }
+
+  /* The banner. Display size is 600 by 150. */
+  .signature {
+    width:600px; height:150px; border-collapse:collapse;
+    background-color:var(--fallback);
+    background-image:url('https://github.com/mozamel-zoma/ThreeU-test-sign/blob/main/BG.gif');          /* EDIT: background image */
+    background-size:600px 150px;
+    background-repeat:no-repeat;
+    color:var(--ink);
+  }
+  .signature td { padding:0; vertical-align:middle; }
+
+  /* LEFT column */
+  .left   { width:228px; padding-left:21px !important; }
+  .name   { font-size:21px; font-weight:bold; line-height:24px; }
+  .title  { font-size:13px; line-height:18px; padding-top:6px; color:var(--soft); }
+  .phone  { font-size:14px; line-height:20px; padding-top:8px; }
+  .phone a { color:var(--ink); text-decoration:none; }
+  .phone img { width:16px; height:16px; vertical-align:middle; margin-right:6px; border:0; }
+  .web    { font-size:13px; line-height:18px; padding-top:4px; }
+  .web a  { color:var(--gold); text-decoration:none; }
+
+  /* MIDDLE column */
+  .middle { width:144px; text-align:center; }
+  .qr     { width:75px; height:75px; border-radius:12px; border:0; display:block; margin:0 auto; }
+  .social { margin:10px auto 0; border-collapse:collapse; }
+  .social td { padding:0 5px; }
+  .social img { width:22px; height:22px; border:0; display:block; }
+
+  /* RIGHT column */
+  .right    { width:228px; text-align:center; padding-right:14px !important; }
+  .logo     { width:100px; height:auto; display:block; margin:0 auto; border:0; }
+  .wordmark { width:120px; height:auto; display:block; margin:2px auto 0; border:0; }
+  .tagline  { font-size:10px; line-height:14px; padding-top:2px; color:var(--soft); }
+</style>
+</head>
+
+<body>
+
+<table class="signature" cellpadding="0" cellspacing="0" border="0">
+  <tr>
+
+    <!-- ============ LEFT: PERSONAL INFO ============ -->
+    <td class="left">
+      <!-- EDIT: name -->
+      <div class="name">Qtada G.M Ahmed</div>
+      <!-- EDIT: job title -->
+      <div class="title">CHIEF TECHNOLOGY OFFICER</div>
+      <!-- EDIT: phone. Change BOTH the number after tel: and the visible number. -->
+      <div class="phone">
+        <a href="tel:+97430476226"><img src="https://github.com/mozamel-zoma/ThreeU-test-sign/blob/main/phone%404x.png" alt="">+974 3047 6226</a>
+      </div>
+     
+    </td>
+
+    <!-- ============ MIDDLE: QR CODE AND SOCIAL ICONS ============ -->
+    <td class="middle">
+      <!-- EDIT: QR image and where it leads -->
+      <a href="https://threeu.app/"><img class="qr" src="https://github.com/mozamel-zoma/ThreeU-test-sign/blob/main/QR%20code.png" alt="QR code"></a>
+
+      <!-- EDIT: social icons. Change href for the link and src for the icon. Delete a whole td to remove one. -->
+      <table class="social" cellpadding="0" cellspacing="0" border="0">
+        <tr>
+          <td><a href="https://www.linkedin.com/in/your-profile"><img src="https://github.com/mozamel-zoma/ThreeU-test-sign/blob/main/linkedin%404x.png" alt="LinkedIn"></a></td>
+          <td><a href="https://www.facebook.com/your-page"><img src="https://github.com/mozamel-zoma/ThreeU-test-sign/blob/main/facebook%404x.png" alt="Facebook"></a></td>
+          <td><a href="https://wa.me/97430476226"><img src="https://github.com/mozamel-zoma/ThreeU-test-sign/blob/main/whatsapp%404x.png" alt="WhatsApp"></a></td>
+          <td><a href="https://x.com/your-handle"><img src="https://github.com/mozamel-zoma/ThreeU-test-sign/blob/main/x-twitter%404x.png" alt="X"></a></td>
+        </tr>
+      </table>
+    </td>
+
+  
+  
+
+    <!-- ============ RIGHT: LOGO AND COMPANY ============ -->
+    <td class="right">
+     
+    </td>
+
+  </tr>
+</table>
+
+</body>
+</html>
